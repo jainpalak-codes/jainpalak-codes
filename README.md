@@ -24,11 +24,7 @@ An analysis of the performance and security of cryptographic algorithms. Present
 **📊 Digital Payment Adoption & Trust** (Data analysis, 2026)
 A data analysis project on how people adopt and trust digital payments.
 
-**🎮 Underwater Adventure** (Game, 2025)
-**🎮 [Underwater Adventure](https://github.com/jainpalak-codes/Underwater-Adventure-Game)**
-
-– A Godot game made to spread ocean awareness (team project)
-
+**🎮 [Underwater Adventure](https://github.com/jainpalak-codes/Underwater-Adventure-Game)** (Game, 2025) A Godot game made to spread ocean awareness (team project).
 
 ## Tools
 Python · SQL · MySQL · NumPy · pandas · scikit-learn · Git & GitHub · Godot · TensorFlow (basic)
