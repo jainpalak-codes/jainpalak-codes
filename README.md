@@ -3,8 +3,9 @@
 B.Tech student (Computer Science, AI & ML) at Atlas SkillTech University, based in Mumbai.
 I'm interested in AI, machine learning and cybersecurity, and I like using code to solve real problems.
 
-🏆 1st place at a hackathon with my team PYROS
-📄 Co-authored and presented a research paper at ICCDM 2026
+🏆 1st place at a hackathon with my team PYROS.
+
+📄 Co-authored and presented a research paper at ICCDM 2026.
 
 ## What I'm learning
 - Machine learning with Python, NumPy, pandas and scikit-learn
@@ -25,6 +26,7 @@ A data analysis project on how people adopt and trust digital payments.
 
 **🎮 Underwater Adventure** (Game, 2025)
 **🎮 [Underwater Adventure](https://github.com/jainpalak-codes/Underwater-Adventure-Game)**
+
 – A Godot game made to spread ocean awareness (team project)
 
 
